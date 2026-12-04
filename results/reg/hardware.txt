@@ -1,0 +1,5 @@
+CPU(s):                                  2
+Model name:                              Intel Xeon Processor (Skylake, IBRS)
+Mem:            3915         370        3539           0         221        3545
+Debian GNU/Linux 13 (trixie)
+6.12.118+deb13-amd64

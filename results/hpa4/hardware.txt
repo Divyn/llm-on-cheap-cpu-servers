@@ -1,0 +1,5 @@
+CPU(s):                                  4
+Model name:                              AMD EPYC-Rome Processor
+Mem:            7941         386        7551           0         234        7555
+Debian GNU/Linux 13 (trixie)
+6.12.118+deb13-amd64

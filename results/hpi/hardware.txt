@@ -1,0 +1,5 @@
+CPU(s):                                  2
+Model name:                              Intel Xeon Processor (Cascadelake)
+Mem:            3915         376        3298           0         458        3539
+Debian GNU/Linux 13 (trixie)
+6.12.118+deb13-amd64

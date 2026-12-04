@@ -1,0 +1,5 @@
+CPU(s):                                  2
+Model name:                              Intel Core Processor (Skylake, IBRS, no TSX)
+Mem:            3916         358        3545           0         227        3557
+Debian GNU/Linux 13 (trixie)
+6.12.118+deb13-amd64
